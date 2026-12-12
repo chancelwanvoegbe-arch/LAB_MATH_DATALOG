@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Merci de citer ce recueil et d’indiquer la fiche ainsi que la révision utilisées."
+title: "Datalog positif typé sur ensembles finis — preuves, supports et certificats"
+authors:
+  - family-names: "WANVOEGBE"
+    given-names: "Toyin Chancel Arnold Lazare"
+version: "1.0.0"
+date-released: 2026-12-12
+url: "https://github.com/chancelwanvoegbe-arch/LAB_MATH_DATALOG"
+preferred-citation:
+  type: report
+  title: "Datalog positif typé sur ensembles finis — preuves, supports et certificats"
+  authors:
+    - family-names: "WANVOEGBE"
+      given-names: "Toyin Chancel Arnold Lazare"
+  year: 2026
+  version: "1.0.0"
+  url: "https://github.com/chancelwanvoegbe-arch/LAB_MATH_DATALOG"
