@@ -4,7 +4,8 @@ title: "Datalog positif typé sur ensembles finis — preuves, supports et certi
 authors:
   - family-names: "WANVOEGBE"
     given-names: "Toyin Chancel Arnold Lazare"
-version: "1.1.0"
+    orcid: "https://orcid.org/0009-0002-4339-4591"
+version: "1.2.0"
 date-released: 2026-12-12
 url: "https://github.com/chancelwanvoegbe-arch/LAB_MATH_DATALOG"
 preferred-citation:
@@ -13,6 +14,7 @@ preferred-citation:
   authors:
     - family-names: "WANVOEGBE"
       given-names: "Toyin Chancel Arnold Lazare"
+      orcid: "https://orcid.org/0009-0002-4339-4591"
   year: 2026
-  version: "1.1.0"
+  version: "1.2.0"
   url: "https://github.com/chancelwanvoegbe-arch/LAB_MATH_DATALOG"
