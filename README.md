@@ -2,7 +2,7 @@
 
 **Toyin Chancel Arnold Lazare WANVOEGBE** · [ORCID 0009-0002-4339-4591](https://orcid.org/0009-0002-4339-4591)
 
-Notes de recherche · Édition du 12 décembre 2026 · Version 1.2.0
+Notes de recherche · Édition du 12 décembre 2026 · Version 1.3.0
 
 Une preuve courte utilise-t-elle forcément le moins de faits possible ? Une réponse négative tient en trois règles.
 
@@ -46,18 +46,19 @@ Ce recueil étudie aussi la vérification des absences, les graphes de dérivati
 | D17 | [Peut-on vérifier un certificat sans charger tous les modèles ?](contributions/17-rejeu-progressif.md) | exp107, exp110, exp112, exp115–exp116 |
 | D18 | [Peut-on émettre et vérifier les modèles de retrait un à un ?](contributions/18-emission-directe.md) | exp117–exp119 |
 | D19 | [Pourquoi un certificat plus compact peut-il coûter plus de temps ?](contributions/19-cout-et-verdicts.md) | exp120–exp122 |
+| D20 | [Quand peut-on conserver un témoin canonique ?](contributions/20-reutilisation-et-graphes.md) | exp123–exp127 |
 
 ## Statut scientifique
 
 Le manuscrit associé est *Supports minimaux, cônes de demande et noyaux ordonnés pour le Datalog positif typé gradué : certificats vérifiables et témoins canoniques*, version de travail du 11 décembre 2026. Le recueil présente aussi des expériences ultérieures. Les fiches donnent des arguments et des exemples. Le manuscrit complet et les programmes expérimentaux restent hors de cette édition documentaire.
 
-Les identifiants exp01 à exp122 servent au repérage des campagnes. Certaines études alimentent plusieurs fiches. Les énoncés signalés comme théorèmes du manuscrit relèvent de la version de travail. Les tests finis ne suffisent pas à établir un théorème général. Les références ci-dessous indiquent des antécédents et des cadres connus. Aucune priorité scientifique globale ni évaluation par les pairs n'est revendiquée.
+Les identifiants exp01 à exp127 servent au repérage des campagnes. Certaines études alimentent plusieurs fiches. Les énoncés signalés comme théorèmes du manuscrit relèvent de la version de travail. Les tests finis ne suffisent pas à établir un théorème général. Les références ci-dessous indiquent des antécédents et des cadres connus. Aucune priorité scientifique globale ni évaluation par les pairs n'est revendiquée.
 
 ## Comment citer
 
 Si vous reprenez une définition propre à ces travaux, un argument, un contre-exemple ou un résultat expérimental, merci de citer la fiche concernée avec son identifiant et sa version. Pour retrouver la révision exacte sur GitHub, ouvrir la fiche, appuyer sur la touche `y` et copier le lien permanent. Citer également les sources originales des résultats classiques utilisés.
 
-> [Toyin Chancel Arnold Lazare WANVOEGBE](https://orcid.org/0009-0002-4339-4591) (2026). *Datalog positif typé sur ensembles finis — preuves, supports et certificats*. Notes de recherche, version 1.2.0. [Dépôt GitHub](https://github.com/chancelwanvoegbe-arch/LAB_MATH_DATALOG).
+> [Toyin Chancel Arnold Lazare WANVOEGBE](https://orcid.org/0009-0002-4339-4591) (2026). *Datalog positif typé sur ensembles finis — preuves, supports et certificats*. Notes de recherche, version 1.3.0. [Dépôt GitHub](https://github.com/chancelwanvoegbe-arch/LAB_MATH_DATALOG).
 
 Les [métadonnées de citation](CITATION.cff) indiquent la référence du recueil. Pour un article paru ultérieurement, utiliser ses propres références bibliographiques.
 
